@@ -1,0 +1,32 @@
+# WordPress secrets and environment files
+wp-config.php
+wp-config-*.php
+.env
+.env.*
+*.key
+*.pem
+
+# Backups, exports and database dumps
+*.sql
+*.sql.gz
+*.wpress
+*.zip
+*.tar
+*.tar.gz
+backups/
+updraft/
+ai1wm-backups/
+
+# Uploaded media, caches and logs
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+*.log
+debug.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
